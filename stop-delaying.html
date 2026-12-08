@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>Stop Delaying, Start Achieving!</title>
+<meta name="claude:search" content="Interactive university campaign platform against procrastination. Students take a diagnostic survey, practice workshop activities, give feedback and track weekly goals. Blue, yellow and white study-planner look; also a habit tracker or student survey app.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<style>
+:root{color-scheme:light dark;--bg:#f4f8ff;--cd:#fff;--tx:#12203f;--mu:#56627f;--bl:#1d5cff;--bd:#0a2a80;--ye:#ffc42e;--yt:#12203f;--ln:#dde6f8;--sf:#eaf1ff;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0c1427;--cd:#152039;--tx:#eef2ff;--mu:#a4b1d1;--bl:#6b97ff;--bd:#a9c0ff;--ln:#27345c;--sf:#1b2a4d}}
+:root[data-theme="dark"]{--bg:#0c1427;--cd:#152039;--tx:#eef2ff;--mu:#a4b1d1;--bl:#6b97ff;--bd:#a9c0ff;--ln:#27345c;--sf:#1b2a4d}
+*,*:before,*:after{box-sizing:inherit}
+body{margin:0;background:var(--bg);color:var(--tx);font:16px/1.6 "Trebuchet MS","Segoe UI",Verdana,sans-serif}
+h1,h2,h3{font-family:"Arial Black","Segoe UI",Impact,sans-serif;line-height:1.15;margin:0 0 .5em}
+a{color:var(--bl)}
+header{background:var(--bl);color:#fff;padding:.7rem 1rem;display:flex;flex-wrap:wrap;gap:.5rem;align-items:center;justify-content:space-between}
+header b{font-family:"Arial Black",Impact,sans-serif;font-size:.95rem}
+nav{display:flex;flex-wrap:wrap;gap:.25rem}
+nav a{color:#fff;text-decoration:none;padding:.35rem .7rem;border-radius:99px;font-size:.88rem}
+nav a.on,nav a:hover{background:var(--ye);color:#12203f}
+main{max-width:980px;margin:0 auto;padding:1.2rem 1rem 3rem}
+.hero{background:var(--bl);color:#fff;border-radius:22px;padding:2.2rem 1.5rem;border-bottom:8px solid var(--ye)}
+.hero h1{font-size:clamp(1.9rem,6vw,3.2rem)}.hero h1 span{background:var(--ye);color:#12203f;padding:0 .25em;border-radius:6px}
+.hero p{max-width:60ch;font-size:1.05rem}.slogan{font-weight:700;color:var(--ye)}
+.btn{display:inline-block;border:0;cursor:pointer;background:var(--ye);color:#12203f;font:700 1rem inherit;font-family:inherit;padding:.7rem 1.4rem;border-radius:99px;text-decoration:none}
+.btn:hover{filter:brightness(.95)}.btn.s{background:var(--sf);color:var(--tx);border:1px solid var(--ln);padding:.45rem .9rem;font-size:.88rem}.btn.b{background:var(--bl);color:#fff}
+.grid{display:grid;gap:1rem;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));margin:1.2rem 0}
+.card{background:var(--cd);border:1px solid var(--ln);border-radius:16px;padding:1.1rem}
+.st{display:block;text-decoration:none;color:inherit;border-top:5px solid var(--ye)}.st:hover{border-top-color:var(--bl)}
+.ic{font-size:1.9rem}.tag{font-size:.8rem;font-weight:700;color:var(--bl)}.tag.ok{color:#168a4a}
+.bar{height:12px;background:var(--sf);border-radius:99px;overflow:hidden;border:1px solid var(--ln)}.bar i{display:block;height:100%;background:linear-gradient(90deg,var(--bl),var(--ye));border-radius:99px;transition:width .4s}
+.q{margin:1.1rem 0}.q>b{display:block;margin-bottom:.4rem}
+.opts{display:flex;flex-wrap:wrap;gap:.4rem}.opts label{cursor:pointer}
+.opts input{position:absolute;opacity:0}.opts span{display:inline-block;padding:.4rem .85rem;border:2px solid var(--ln);border-radius:99px;background:var(--cd);font-size:.92rem}
+.opts input:checked+span{background:var(--bl);border-color:var(--bl);color:#fff}.opts input:focus-visible+span{outline:3px solid var(--ye)}
+input[type=text],input[type=date],textarea{width:100%;font:inherit;color:var(--tx);background:var(--cd);border:2px solid var(--ln);border-radius:12px;padding:.6rem .8rem}
+textarea{min-height:76px;resize:vertical}input:focus,textarea:focus{outline:3px solid var(--ye);border-color:var(--bl)}
+.tabs{display:flex;flex-wrap:wrap;gap:.4rem;margin:1rem 0}.tabs button{border:2px solid var(--ln);background:var(--cd);color:var(--tx);border-radius:99px;padding:.45rem .9rem;cursor:pointer;font:inherit;font-weight:700}
+.tabs button.on{background:var(--ye);color:#12203f;border-color:var(--ye)}
+.row{display:flex;gap:.5rem;align-items:center}.row input[type=text]{flex:1}
+ul.l{list-style:none;padding:0;margin:.6rem 0}ul.l li{display:flex;gap:.6rem;align-items:center;padding:.5rem .7rem;background:var(--sf);border-radius:10px;margin:.3rem 0}
+ul.l li.d span{text-decoration:line-through;color:var(--mu)}ul.l li span{flex:1}ul.l input{width:1.2rem;height:1.2rem;accent-color:var(--bl)}
+.x{border:0;background:none;color:var(--mu);cursor:pointer;font-size:1.1rem}
+table{width:100%;border-collapse:collapse;font-size:.88rem;display:block;overflow-x:auto}td,th{border:1px solid var(--ln);padding:.4rem .6rem;text-align:left}th{background:var(--sf)}
+.note{background:var(--sf);border-left:5px solid var(--ye);padding:.7rem 1rem;border-radius:8px;font-size:.92rem}
+.res{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,2fr) 2.2rem;gap:.5rem;align-items:center;font-size:.88rem;margin:.25rem 0}
+.circ{width:150px;height:150px;border-radius:50%;margin:1rem auto;background:var(--ye);color:#12203f;display:grid;place-items:center;font-weight:700;text-align:center;transition:transform 1s linear}
+.big{font:700 2.6rem "Arial Black",sans-serif;text-align:center;color:var(--bl)}
+details{background:var(--cd);border:1px solid var(--ln);border-radius:14px;padding:.8rem 1rem;margin:.6rem 0}summary{cursor:pointer;font-weight:700}
+.two{display:grid;gap:1rem;grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}
+h2{font-size:1.5rem}h3{font-size:1.1rem}.mu{color:var(--mu)}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style></head><body>
+<header><b>🚀 STOP DELAYING, START ACHIEVING!</b>
+<nav><a href="#home">Home</a><a href="#survey">1 Survey</a><a href="#workshop">2 Workshop</a><a href="#feedback">3 Feedback</a><a href="#follow">4 Follow-up</a><a href="#resources">Resources</a></nav></header>
+<main id="app"></main>
+<script>
+const $=s=>document.querySelector(s),esc=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+let mem={},T=null,wt="A",sh={};const K="sdsa_v1";
+function L(){try{const r=localStorage.getItem(K);if(r)return JSON.parse(r)}catch(e){}return mem}
+function S(d){mem=d;try{localStorage.setItem(K,JSON.stringify(d))}catch(e){}}
+const G=(k,v)=>{const d=L();return d[k]===undefined?v:d[k]},P=(k,v)=>{const d=L();d[k]=v;S(d)};
+const SC=["Never","Rarely","Sometimes","Often","Always"],CA=["Lack of motivation","Stress and anxiety","Social media and distractions","Poor time management","Fear of failure","Difficulty organizing tasks"],YN=["Yes","Neutral","No"];
+const SV={
+pre:{n:"Diagnostic Survey – Identify Your Habits",q:[
+{id:"freq",t:"s",q:"How often do you postpone your academic responsibilities?",o:SC},
+{id:"reason",t:"s",q:"What is the main reason why you delay your tasks?",o:CA},
+{id:"time",t:"s",q:"Do you have difficulties managing your time?",o:SC},
+{id:"dist",t:"s",q:"Do you get distracted easily when studying?",o:SC},
+{id:"stress",t:"s",q:"Do you feel stressed when you have many assignments?",o:SC},
+{id:"dead",t:"s",q:"Do you usually complete your tasks before the deadline?",o:["Yes, almost always","Sometimes","Rarely","No, usually at the last minute"]},
+{id:"motiv",t:"s",q:"How motivated do you feel when starting an academic activity?",o:["Very low","Low","Medium","High","Very high"]},
+{id:"also",t:"m",q:"Which other causes also affect you? (select all that apply)",o:CA},
+{id:"help",t:"t",q:"What would help you most to stop delaying your tasks?"}]},
+post:{n:"Evaluation and Feedback – Share Your Experience",q:[
+{id:"learn",t:"t",q:"What did you learn from the workshop?"},
+{id:"best",t:"s",q:"Which strategy was the most useful for you?",o:["Weekly planner and to-do list","Pomodoro technique","Splitting tasks into small steps","Breathing and active breaks","Goal setting"]},
+{id:"prep",t:"s",q:"Do you feel more prepared to manage your time?",o:YN},
+{id:"und",t:"s",q:"Did the activities help you understand your procrastination habits?",o:YN},
+{id:"diff",t:"t",q:"What difficulties did you experience?"},
+{id:"imp",t:"t",q:"What would you improve about the workshop?"},
+{id:"over",t:"s",q:"Overall, how was your experience?",o:["Positive","Neutral","Negative"]},
+{id:"com",t:"t",q:"Additional comments (optional)",opt:1}]}};
+const TIPS={"Lack of motivation":"Start with a 5-minute version of the task and reward yourself after. Link each task to a personal reason.","Stress and anxiety":"Try the breathing exercise in Workshop C before starting, and cut the task into steps so it feels lighter.","Social media and distractions":"Put your phone in another room, mute notifications and study in Pomodoro blocks of 25 minutes.","Poor time management":"Build a weekly planner and give every task a day and an hour. Start with Workshop A.","Fear of failure":"Aim for a rough first draft, not a perfect one. Set small goals where finishing is enough.","Difficulty organizing tasks":"Break big assignments into small steps (Workshop B) and order them by deadline."};
+function form(k){const s=SV[k];return `<form id="f" onsubmit="return sub(event,'${k}')">`+s.q.map(q=>`<div class="q"><b>${esc(q.q)}</b>`+(q.t=="t"?`<textarea name="${q.id}" maxlength="600"></textarea>`:`<div class="opts">`+q.o.map(o=>`<label><input type="${q.t=="m"?"checkbox":"radio"}" name="${q.id}" value="${esc(o)}"><span>${esc(o)}</span></label>`).join("")+`</div>`)+`</div>`).join("")+`<p id="err" class="mu" role="alert"></p><button class="btn b">Send my answers</button></form><p class="note">🔒 Anonymous: no name, email or ID is collected. Answers are saved only in this browser.</p>`}
+function sub(e,k){e.preventDefault();const fd=new FormData($("#f")),a={};for(const q of SV[k].q){if(q.t=="t")a[q.id]=(fd.get(q.id)||"").trim();else if(q.t=="m")a[q.id]=fd.getAll(q.id);else{a[q.id]=fd.get(q.id);if(!a[q.id]){$("#err").textContent="Please answer: "+q.q;return false}}}
+const arr=G(k,[]);arr.push({ts:Date.now(),a});P(k,arr);sh[k]=0;rr();return false}
+function bars(k){const arr=G(k,[]);return SV[k].q.filter(q=>q.t!="t").map(q=>{const c={};q.o.forEach(o=>c[o]=0);arr.forEach(r=>[].concat(r.a[q.id]||[]).forEach(v=>{if(c[v]!==undefined)c[v]++}));return `<h3>${esc(q.q)}</h3>`+q.o.map(o=>`<div class="res"><span>${esc(o)}</span><div class="bar"><i style="width:${arr.length?c[o]/arr.length*100:0}%"></i></div><b>${c[o]}</b></div>`).join("")}).join("")+SV[k].q.filter(q=>q.t=="t").map(q=>{const x=arr.map(r=>r.a[q.id]).filter(Boolean);return `<h3>${esc(q.q)}</h3>`+(x.length?`<ul class="l">`+x.slice(-20).reverse().map(v=>`<li><span>${esc(v)}</span></li>`).join("")+`</ul>`:`<p class="mu">No written answers yet.</p>`)}).join("")}
+function guide(a){const idx=v=>SC.indexOf(v),sc=(idx(a.freq)+idx(a.time)+idx(a.dist)+idx(a.stress))/4,mo=["Very low","Low","Medium","High","Very high"].indexOf(a.motiv);
+const lv=sc>=3?"high":sc>=1.8?"moderate":"low";return `<div class="note"><b>Your habit profile: ${lv} tendency to procrastinate.</b><br>Main cause you identified: <b>${esc(a.reason)}</b>. ${TIPS[a.reason]||""}${mo<=1?"<br>Your motivation is low when starting: try the 5-minute rule and small goals.":""}${a.also&&a.also.length?"<br>Other causes: "+a.also.map(esc).join(", ")+".":""}</div>`}
+function post(a){}
+function insights(){const arr=G("post",[]);if(!arr.length)return"";const pos=[],imp=[];[["prep","Feeling more prepared to manage time"],["und","Understanding procrastination habits"],["over","Overall experience"]].forEach(([id,n])=>{const g=arr.filter(r=>r.a[id]==(id=="over"?"Positive":"Yes")).length,b=arr.filter(r=>r.a[id]==(id=="over"?"Negative":"No")).length;(g>=b&&g>0?pos:imp).push(`${n} (${g} positive, ${b} negative of ${arr.length})`)});
+const f={};arr.forEach(r=>f[r.a.best]=(f[r.a.best]||0)+1);const top=Object.entries(f).sort((a,b)=>b[1]-a[1])[0];
+return `<div class="two"><div class="card"><h3>✅ Positive aspects</h3><ul>${pos.map(x=>`<li>${x}</li>`).join("")||"<li>None clearly identified yet.</li>"}${top?`<li>Most useful strategy: ${esc(top[0])} (${top[1]})</li>`:""}</ul></div><div class="card"><h3>🔧 Points to improve</h3><ul>${imp.map(x=>`<li>${x}</li>`).join("")||"<li>None flagged by the choice questions. Read the written suggestions below.</li>"}</ul></div></div>`}
+function surveyView(k,intro){const arr=G(k,[]);if(!arr.length||sh[k])return form(k);const last=arr[arr.length-1];
+return `<div class="tabs"><button class="${sh[k+"t"]!="g"?"on":""}" onclick="sh['${k}t']='i';rr()">My result</button><button class="${sh[k+"t"]=="g"?"on":""}" onclick="sh['${k}t']='g';rr()">Group summary (${arr.length})</button></div>`+
+(sh[k+"t"]=="g"?`<div class="card"><p class="note">Summary of all ${arr.length} submission(s) saved <b>on this device</b>. Data is not synced between users or devices.</p>${k=="post"?insights():""}${bars(k)}</div>`:
+`<div class="card"><h3>Your latest answers (${new Date(last.ts).toLocaleDateString()})</h3>${k=="pre"?guide(last.a):""}<ul class="l">`+SV[k].q.filter(q=>last.a[q.id]&&last.a[q.id].length).map(q=>`<li><span><b>${esc(q.q)}</b><br>${[].concat(last.a[q.id]).map(esc).join(", ")}</span></li>`).join("")+`</ul></div>`)+`<p><button class="btn s" onclick="sh['${k}']=1;rr()">Take it again</button> `+(k=="pre"?`<a class="btn b" href="#workshop">Go to Workshop</a>`:`<a class="btn b" href="#follow">Go to Weekly Follow-up</a>`)+`</p>`}
+function done(){const w=G("wsdone",0)||G("steps",[]).length||G("goals",[]).length;return[G("pre",[]).length>0,!!w,G("post",[]).length>0,G("hist",[]).length>0]}
+function ck(k,i,fn){const a=G(k,[]);a[i].d=!a[i].d;P(k,a);rr()}
+function lst(k){return `<ul class="l">`+G(k,[]).map((x,i)=>`<li class="${x.d?"d":""}"><input type="checkbox" ${x.d?"checked":""} onchange="ck('${k}',${i})" aria-label="Done"><span>${esc(x.t)}</span><button class="x" onclick="del('${k}',${i})" aria-label="Remove">✕</button></li>`).join("")+`</ul>`}
+function add(k,id){const v=$("#"+id).value.trim();if(!v)return;const a=G(k,[]);a.push({t:v,d:0});P(k,a);rr();setTimeout(()=>$("#"+id)&&$("#"+id).focus(),0)}
+function del(k,i){const a=G(k,[]);a.splice(i,1);P(k,a);rr()}
+function addrow(k,id,ph,b){return `<div class="row"><input type="text" id="${id}" maxlength="140" placeholder="${ph}" onkeydown="if(event.key=='Enter')add('${k}','${id}')"><button class="btn b" onclick="add('${k}','${id}')">${b}</button></div>`}
+function pb(n,t){const p=t?Math.round(n/t*100):0;return `<div class="bar" role="progressbar" aria-valuenow="${p}" aria-valuemin="0" aria-valuemax="100"><i style="width:${p}%"></i></div>`}
+const R={
+home(){const d=done(),n=d.filter(Boolean).length,st=[["survey","📋","1. Diagnostic Survey","Identify your habits: find out why you delay your tasks."],["workshop","🎓","2. Educational Workshop","Learn to take action with four practical modules."],["feedback","💬","3. Evaluation and Feedback","Share your experience and help us improve."],["follow","📈","4. Weekly Follow-up","Track your progress and celebrate small wins."]];
+return `<section class="hero"><h1>STOP DELAYING,<br><span>START ACHIEVING!</span></h1><p class="slogan">Small Steps Today, Big Achievements Tomorrow.</p><p>A university campaign to reduce procrastination. Discover your habits, learn practical strategies for time, tasks, emotions and goals, and follow your progress week by week.</p><a class="btn" href="#survey">Start Your Journey</a></section>
+<div class="card" style="margin-top:1.2rem"><b>Your journey: ${n} of 4 stages completed</b>${pb(n,4)}</div><div class="grid">`+st.map((s,i)=>`<a class="card st" href="#${s[0]}"><div class="ic">${s[1]}</div><h3>${s[2]}</h3><p class="mu">${s[3]}</p><span class="tag ${d[i]?"ok":""}">${d[i]?"✔ Completed":"Open stage"}</span></a>`).join("")+`</div><a class="card st" href="#resources" style="display:block"><div class="ic">📚</div><h3>Digital Resource Center</h3><p class="mu">Always available: what procrastination is, causes, consequences, study habits, motivation, stress and the Pomodoro technique.</p></a>
+<p class="note" style="margin-top:1.2rem">💾 Your information is saved only on this device and browser. It is not shared or synced automatically with other participants. <button class="btn s" onclick="clr(this)">Delete my saved data</button></p>`},
+survey(){return `<h2>📋 1. Diagnostic Survey – Identify Your Habits</h2><p class="mu">Answer honestly. Your results come only from your own answers.</p>`+surveyView("pre")},
+feedback(){return `<h2>💬 3. Evaluation and Feedback – Share Your Experience</h2><p class="mu">Complete this after the workshop. The summary is built only from recorded answers.</p>`+surveyView("post")},
+workshop(){const m={A:A_(),B:B_(),C:C_(),D:D_()};return `<h2>🎓 2. Educational Workshop – Learn to Take Action</h2><div class="tabs">`+[["A","⏱ Time"],["B","🧩 Tasks"],["C","🌬 Emotions"],["D","🎯 Goals"]].map(t=>`<button class="${wt==t[0]?"on":""}" onclick="wt='${t[0]}';rr()">${t[0]}. ${t[1]}</button>`).join("")+`</div>`+m[wt]+`<p><button class="btn" onclick="P('wsdone',1);alert2(this)">${G("wsdone",0)?"✔ Workshop marked as complete":"Mark workshop as complete"}</button></p>`},
+follow(){const g=G("goals",[]),dn=g.filter(x=>x.d).length,dr=G("draft",{}),h=G("hist",[]);
+const f=(id,l,ph)=>`<div class="q"><b>${l}</b><textarea id="${id}" oninput="dr('${id}',this.value)" placeholder="${ph}">${esc(dr[id]||"")}</textarea></div>`;
+return `<h2>📈 4. Weekly Follow-up – Track Your Progress</h2><div class="card"><h3>This week’s progress</h3>${pb(dn,g.length)}<p class="mu">${dn} of ${g.length} weekly goals completed${g.length&&dn==g.length?" 🎉 Great job!":""}. Weeks reviewed: ${h.length}</p></div>
+<div class="card" style="margin-top:1rem"><h3>🎯 Weekly goals</h3>${addrow("goals","gi","Add a small goal for this week","Add")}${lst("goals")}${g.length?"":`<p class="mu">No goals yet. Start with one small step.</p>`}</div>
+<div class="card" style="margin-top:1rem"><h3>📝 Weekly review</h3>${f("ach","Achievements","What did you complete?")}${f("chal","Challenges","What was difficult?")}${f("strat","Strategies that worked","Pomodoro, planner, breaks...")}${f("less","Lessons learned","What did you learn?")}${f("refl","Reflection on your progress","How do you feel about your week?")}${f("next","Next week’s goals (one per line)","They will become your new weekly goals")}<p id="wkmsg" class="mu" role="alert"></p><button class="btn b" onclick="saveWk()">Save weekly review</button></div>
+<div class="card" style="margin-top:1rem"><h3>🤝 Weekly Meetings</h3><p>Participants are invited to meet every week to share experiences, difficulties and achievements with other students. Bring your weekly review: hearing how others deal with delays is a strategy in itself.</p></div>
+<h3 style="margin-top:1.2rem">Previous weeks</h3>`+(h.length?h.slice().reverse().map(w=>`<details><summary>${esc(w.date)} · ${w.done}/${w.total} goals (${w.total?Math.round(w.done/w.total*100):0}%)</summary>${pb(w.done,w.total)}<ul>${w.goals.map(x=>`<li>${x.d?"✔":"○"} ${esc(x.t)}</li>`).join("")}</ul>`+[["Achievements","ach"],["Challenges","chal"],["Strategies","strat"],["Lessons learned","less"],["Reflection","refl"],["Next week’s goals","next"]].map(([l,k])=>w.f[k]?`<p><b>${l}:</b> ${esc(w.f[k])}</p>`:"").join("")+`</details>`).join(""):`<p class="mu">Your saved weeks will appear here.</p>`)},
+resources(){const r=[["What is procrastination?","Procrastination is voluntarily delaying a task even though you know the delay will hurt you. Example: you plan to start an essay at 4 pm, but you check social media “for five minutes” and it is suddenly 7 pm."],["Main causes of procrastination","Lack of motivation, stress and anxiety, social media and distractions, poor time management, fear of failure and difficulty organizing tasks. Knowing your main cause tells you which strategy to try first."],["Consequences of procrastination","Last-minute work, lower grades, more stress, poor sleep, guilt and less time for rest. Example: delaying a project for two weeks often means one all-nighter instead of seven calm 30-minute sessions."],["Time management tips","• Plan your week every Sunday.\n• Give each task a day and an hour.\n• Do the hardest task first.\n• Keep a to-do list with no more than three priorities a day.\n• Leave free time for rest."],["Study habits","Study in the same quiet place, keep your phone away, review notes the same day, study in short sessions, and prepare your materials the night before."],["Motivation and self-discipline","Use the 5-minute rule: promise to work for just five minutes. Set small goals, track them and reward yourself. Discipline grows with repetition, not with perfect mood."],["Stress management","Breathe slowly (4 seconds in, 4 hold, 6 out), take a short walk, stretch, sleep enough and talk to someone. Try the guided breathing in Workshop C."],["Pomodoro technique","Choose one task, work 25 minutes without distractions, rest 5 minutes. After four rounds take a 15–30 minute break. Practice it in Workshop A."]];
+return `<h2>📚 Digital Resource Center</h2><p class="mu">Short explanations and tips you can use today.</p>`+r.map((x,i)=>`<details ${i==0?"open":""}><summary>${x[0]}</summary><p style="white-space:pre-line">${x[1]}</p></details>`).join("")}};
+function A_(){return `<div class="card"><h3>A. Time Management and Planning</h3><p>Organize your responsibilities with three simple tools:</p><ul><li><b>Weekly planner:</b> give each task a day and a time block.</li><li><b>To-do list:</b> write at most three priorities per day.</li><li><b>Pomodoro technique:</b> 25 minutes of focus, 5 minutes of rest.</li></ul></div>
+<div class="card" style="margin-top:1rem"><h3>Practical example: one study week</h3><table><tr><th>Day</th><th>Morning</th><th>Afternoon</th><th>Evening</th></tr><tr><td>Mon</td><td>Class</td><td>Read chapter (2 Pomodoros)</td><td>Review notes 30 min</td></tr><tr><td>Tue</td><td>Class</td><td>Essay outline (1 Pomodoro)</td><td>Free time</td></tr><tr><td>Wed</td><td>Class</td><td>Essay draft (3 Pomodoros)</td><td>Quiz practice</td></tr><tr><td>Thu</td><td>Class</td><td>Group work</td><td>Edit essay</td></tr><tr><td>Fri</td><td>Class</td><td>Submit essay</td><td>Plan next week</td></tr></table></div>
+<div class="card" style="margin-top:1rem"><h3>⏱ Try a Pomodoro</h3><div class="big" id="pt">25:00</div><p style="text-align:center" id="pm" class="mu">Ready to focus?</p><p style="text-align:center"><button class="btn b" onclick="pomo(25)">Focus 25 min</button> <button class="btn s" onclick="pomo(5)">Rest 5 min</button> <button class="btn s" onclick="clearInterval(T);$('#pt').textContent='25:00'">Reset</button></p></div>`}
+function B_(){const s=G("steps",[]),d=s.filter(x=>x.d).length;return `<div class="card"><h3>B. Task Organization</h3><p>Big tasks feel heavy. Cut them into small steps you can finish in 25 minutes or less. Example: “Write essay” → choose topic, find 3 sources, write outline, draft introduction, draft body, edit.</p></div>
+<div class="card" style="margin-top:1rem"><h3>🧩 Break down your task</h3><div class="q"><b>Pending task</b><input type="text" id="tk" maxlength="140" value="${esc(G("task",""))}" oninput="P('task',this.value)" placeholder="e.g. Prepare my English presentation"></div><b>Small steps</b>${addrow("steps","si","Add a small step","Add step")}${lst("steps")}${s.length?`${pb(d,s.length)}<p class="mu">${d} of ${s.length} steps done</p>`:`<p class="mu">Add your first step. Make it so small it feels easy.</p>`}</div>`}
+function C_(){return `<div class="card"><h3>C. Emotional Regulation Strategies</h3><ul><li><b>Breathing exercises:</b> slow breathing calms your body in about two minutes.</li><li><b>Active breaks:</b> stand, stretch, drink water or walk for 5 minutes.</li><li><b>Stress management:</b> name the feeling, shrink the task, start with five minutes.</li></ul><p class="note">Before starting a task: 1) Take three slow breaths. 2) Say “I only need to start.” 3) Silence your phone. 4) Open only the material you need.</p></div>
+<div class="card" style="margin-top:1rem"><h3>🌬 Guided breathing</h3><div class="circ" id="bc"><span id="bt">Ready</span></div><p style="text-align:center"><button class="btn b" onclick="breathe()">Start</button> <button class="btn s" onclick="clearInterval(T);$('#bt').textContent='Ready';$('#bc').style.transform='scale(1)'">Stop</button></p><p class="mu" style="text-align:center">Inhale 4 · Hold 4 · Exhale 6</p></div>`}
+function D_(){const g=G("wgoals",[]);return `<div class="card"><h3>D. Goal Setting</h3><p>Good goals are small, realistic and achievable. Examples of weekly goals:</p><ul><li>Study English vocabulary 20 minutes on three days.</li><li>Finish the essay introduction by Wednesday.</li><li>Use two Pomodoros before checking social media.</li></ul></div><div class="card" style="margin-top:1rem"><h3>🎯 My academic goals</h3>${addrow("wgoals","wg","Write your own small goal","Add goal")}${lst("wgoals")}${g.length?"":`<p class="mu">No goals yet.</p>`}<p class="mu">Want to track them each week? Copy them to the Weekly Follow-up.</p></div>`}
+function pomo(m){clearInterval(T);let s=m*60;const u=()=>{$("#pt").textContent=String(Math.floor(s/60)).padStart(2,"0")+":"+String(s%60).padStart(2,"0");$("#pm").textContent=m==25?"Focus: one task only.":"Rest: stand up and stretch."};u();T=setInterval(()=>{s--;u();if(s<=0){clearInterval(T);$("#pm").textContent="Time is up! Great work."}},1000)}
+function breathe(){clearInterval(T);const ph=[["Inhale",4,1.4],["Hold",4,1.4],["Exhale",6,1]];let i=0,c=ph[0][1],n=0;const u=()=>{$("#bt").textContent=ph[i][0]+" "+c;$("#bc").style.transform="scale("+ph[i][2]+")"};u();T=setInterval(()=>{c--;if(c<=0){i=(i+1)%3;c=ph[i][1];if(i==0)n++;if(n>=5){clearInterval(T);$("#bt").textContent="Well done";$("#bc").style.transform="scale(1)";return}}u()},1000)}
+function dr(k,v){const d=G("draft",{});d[k]=v;P("draft",d)}
+function saveWk(){const g=G("goals",[]),f=G("draft",{});if(!g.length&&!Object.values(f).some(v=>v&&v.trim())){$("#wkmsg").textContent="Add at least one goal or write something in your review first.";return}
+const h=G("hist",[]);h.push({date:new Date().toLocaleDateString(),goals:g,done:g.filter(x=>x.d).length,total:g.length,f});P("hist",h);P("goals",(f.next||"").split("\n").map(x=>x.trim()).filter(Boolean).map(t=>({t,d:0})));P("draft",{});rr()}
+function clr(b){if(b.dataset.c){S({});sh={};rr()}else{b.dataset.c=1;b.textContent="Click again to confirm"}}
+function alert2(b){rr()}
+function route(keep){clearInterval(T);const n=(location.hash||"#home").slice(1),f=R[n]||R.home;const y=scrollY;$("#app").innerHTML=f();document.querySelectorAll("nav a").forEach(a=>a.classList.toggle("on",a.getAttribute("href")=="#"+n));scrollTo(0,keep?y:0)}
+function rr(){route(1)}
+addEventListener("hashchange",()=>route());route();
+</script></body></html>
